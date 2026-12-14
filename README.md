@@ -58,7 +58,7 @@ Proje kök dizininde:
 python app.py
 ```
 
-Flask geliştirme sunucusu varsayılan olarak `http://127.0.0.1:5000` adresinde başlar. Uygulama ilk açılışta `schema.sql` dosyasını kullanarak tabloyu oluşturur.
+Flask geliştirme sunucusu `http://127.0.0.1:8000` adresinde başlar. Uygulama ilk açılışta `schema.sql` dosyasını kullanarak tabloyu oluşturur.
 
 ## Testleri çalıştırma
 
