@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS kutuphane (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    baslik TEXT NOT NULL,
+    aciklama TEXT NOT NULL,
+    kategori TEXT NOT NULL,
+    cikis_yili INTEGER,
+    olusturma TEXT DEFAULT CURRENT_TIMESTAMP
+);
